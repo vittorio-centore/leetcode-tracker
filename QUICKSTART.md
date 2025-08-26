@@ -32,6 +32,8 @@ cd leetcode-tracker
 3. Run the SQL in `backend/supabase.sql`
 4. Copy config to `frontend/.env.local`
 
+*Note: This project is configured for Firebase by default. Supabase setup requires additional configuration.*
+
 ### 3. Start Development
 ```bash
 cd frontend
@@ -87,7 +89,7 @@ firebase deploy       # Deploy to Firebase
 - Run `npm install` in the frontend directory
 - Check that Node.js version is 18+
 
-### Firebase/Supabase connection issues
+### Firebase connection issues
 - Verify your `.env.local` credentials
 - Check browser console for error messages
 - Ensure backend services are enabled
@@ -99,7 +101,7 @@ firebase deploy       # Deploy to Firebase
 ## 📚 Next Steps
 
 1. **Read the docs**: Check `docs/ARCHITECTURE.md`
-2. **Choose backend**: Firebase (easier) or Supabase (SQL)
+2. **Configure Firebase**: Set up Auth, Firestore, and Functions
 3. **Start coding**: Begin with auth system
 4. **Join community**: Share your progress!
 

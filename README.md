@@ -33,7 +33,7 @@ A spaced-repetition learning app for LeetCode problems with intelligent scheduli
 ```
 leetcode-tracker/
 ├── frontend/          # React SPA (Vite)
-├── backend/           # Firebase/Supabase config
+├── backend/           # Firebase config
 ├── docs/             # Documentation
 └── scripts/          # Build/deployment scripts
 ```
@@ -43,7 +43,12 @@ leetcode-tracker/
 ### Prerequisites
 - Node.js 18+
 - npm/yarn/pnpm
-- Firebase/Supabase account
+- Firebase account
+
+### Quick Setup
+1. Run the setup script: `./scripts/dev-setup.sh`
+2. Follow the [Firebase Setup Guide](docs/FIREBASE_SETUP.md)
+3. Start development: `cd frontend && npm run dev`
 
 ### Development
 ```bash

@@ -31,6 +31,8 @@ The LeetCode Tracker is a spaced-repetition learning application designed to hel
 - **Hosting**: Vercel/Netlify
 - **Scheduling**: pg_cron
 
+*Note: This project is configured for Firebase by default.*
+
 ## Data Model
 
 ### Core Entities
